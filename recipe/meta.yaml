@@ -1,5 +1,7 @@
 {% set name = "ginga" %}
 {% set version = "7.7.0" %}
+# NOTE: Uncomment if package min is not also conda min
+# {% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
