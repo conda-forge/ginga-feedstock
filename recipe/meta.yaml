@@ -1,5 +1,5 @@
 {% set name = "ginga" %}
-{% set version = "7.6.0" %}
+{% set version = "7.7.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 83b7faf1f87ac1e6bfd1dbfa4b310ed9d43c36aac9c092bd5c61f2af1d5cc14c
+  sha256: 3197171436c13ae106db55928fd979d4297e3e23bacd4bfcc0277026c7966845
 
 build:
   noarch: python
@@ -29,7 +29,7 @@ requirements:
     - astropy-base >=7.2.1
     - numpy >=1.26
     - qtpy >=2.4.1
-    - pillow >=12.3.0
+    - pillow >=13.0.0
     - pyyaml >=6.0
     - puremagic >=1.28
     - setuptools
