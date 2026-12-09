@@ -1,5 +1,5 @@
 {% set name = "ginga" %}
-{% set version = "7.7.0" %}
+{% set version = "7.8.0" %}
 # NOTE: Uncomment if package min is not also conda min
 # {% set python_min = "3.11" %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 3197171436c13ae106db55928fd979d4297e3e23bacd4bfcc0277026c7966845
+  sha256: fb23b5981742619361841d737c9a6539867ded768d1a12893471f8719d68a70b
 
 build:
   noarch: python
@@ -28,7 +28,7 @@ requirements:
   run:
     - python >={{ python_min }}
     - astropy-base >=7.2.1
-    - numpy >=1.26
+    - numpy >=2.1
     - qtpy >=2.4.1
     - pillow >=13.0.0
     - pyyaml >=6.0
