@@ -1,5 +1,5 @@
 {% set name = "ginga" %}
-{% set version = "7.9.0" %}
+{% set version = "7.9.1" %}
 # NOTE: Uncomment if package min is not also conda min
 # {% set python_min = "3.11" %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 93d86e3923b30844b50eb09ccc783857103ad4a8ba76e5d0fb37ed0fee98cba9
+  sha256: 79ae2ae0c991eda8e2b667e67efedcc2f5d56b6e8e2536a31bfe16232ecf802c
 
 build:
   noarch: python
@@ -25,6 +25,7 @@ requirements:
     - pip
     - setuptools
     - setuptools_scm
+    - babel >=2.18.0
   run:
     - python >={{ python_min }}
     - astropy-base >=7.2.1
@@ -33,6 +34,7 @@ requirements:
     - pillow >=13.0.0
     - pyyaml >=6.0
     - puremagic >=1.28
+    - packaging >=23.1
     - setuptools
 
 test:
