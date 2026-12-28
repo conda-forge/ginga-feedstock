@@ -25,6 +25,7 @@ requirements:
     - pip
     - setuptools
     - setuptools_scm
+    - babel >=2.18.0
   run:
     - python >={{ python_min }}
     - astropy-base >=7.2.1
@@ -33,6 +34,7 @@ requirements:
     - pillow >=13.0.0
     - pyyaml >=6.0
     - puremagic >=1.28
+    - packaging >=23.1
     - setuptools
 
 test:
