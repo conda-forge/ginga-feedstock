@@ -1,7 +1,6 @@
 {% set name = "ginga" %}
 {% set version = "7.9.0" %}
-# NOTE: Uncomment if package min is not also conda min
-# {% set python_min = "3.11" %}
+{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
@@ -21,12 +20,12 @@ build:
 
 requirements:
   host:
-    - python # {{ python_min }}
+    - python {{ python_min }}
     - pip
     - setuptools
     - setuptools_scm
   run:
-    - python # >={{ python_min }}
+    - python >={{ python_min }}
     - astropy-base >=7.2.1
     - numpy >=2.1
     - qtpy >=2.4.1
@@ -38,7 +37,7 @@ requirements:
 test:
   requires:
     - pytest
-    - python # {{ python_min }}
+    - python {{ python_min }}
   imports:
     - ginga
     - ginga.aggw
